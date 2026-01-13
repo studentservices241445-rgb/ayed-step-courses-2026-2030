@@ -1,0 +1,22 @@
+{
+  "name": "أكاديمية عايد 2026-2030",
+  "short_name": "Ayed STEP",
+  "description": "منصة أكاديمية عايد لدورات STEP المكثفة والشاملة للأعوام 2026-2030",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#FBFBFE",
+  "theme_color": "#F0A500",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
